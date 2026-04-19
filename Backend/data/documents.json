@@ -1,0 +1,284 @@
+{
+  "documents": [
+    {
+      "id": 1,
+      "title": "Binary Search",
+      "category": "technology",
+      "keywords": ["algorithms", "search", "arrays", "time complexity"],
+      "content": "Binary search finds a target in a sorted list by repeatedly checking the middle element and cutting the search space in half. Its time complexity is O(log n) when the data is already sorted."
+    },
+    {
+      "id": 2,
+      "title": "Photosynthesis",
+      "category": "science",
+      "keywords": ["plants", "biology", "sunlight", "chlorophyll"],
+      "content": "Photosynthesis is the process plants use to convert sunlight, carbon dioxide, and water into glucose and oxygen. Chlorophyll in plant cells captures the light energy needed for the reaction."
+    },
+    {
+      "id": 3,
+      "title": "World War II",
+      "category": "history",
+      "keywords": ["history", "global conflict", "allies", "axis"],
+      "content": "World War II was a global conflict fought from 1939 to 1945 involving the Allied and Axis powers. It reshaped international politics, accelerated technological change, and ended with the defeat of Nazi Germany and Imperial Japan."
+    },
+    {
+      "id": 4,
+      "title": "Solar System",
+      "category": "space",
+      "keywords": ["planets", "sun", "astronomy", "orbit"],
+      "content": "The solar system consists of the Sun and the objects that orbit it, including eight planets, moons, asteroids, and comets. Gravity from the Sun keeps these bodies in their paths."
+    },
+    {
+      "id": 5,
+      "title": "Human Heart",
+      "category": "health",
+      "keywords": ["biology", "circulation", "organs", "blood"],
+      "content": "The human heart is a muscular organ that pumps blood through the circulatory system. It delivers oxygen and nutrients to tissues while carrying away carbon dioxide and other waste products."
+    },
+    {
+      "id": 6,
+      "title": "Climate Change",
+      "category": "environment",
+      "keywords": ["global warming", "greenhouse gases", "weather", "carbon emissions"],
+      "content": "Climate change refers to long term shifts in temperatures and weather patterns, largely driven today by human caused greenhouse gas emissions. Its effects include rising sea levels, stronger heat waves, and changing rainfall patterns."
+    },
+    {
+      "id": 7,
+      "title": "Supply and Demand",
+      "category": "economics",
+      "keywords": ["markets", "prices", "economics", "trade"],
+      "content": "Supply and demand is a core economic model that explains how prices are set in markets. When demand rises faster than supply, prices tend to increase, while excess supply tends to push prices down."
+    },
+    {
+      "id": 8,
+      "title": "Machine Learning",
+      "category": "technology",
+      "keywords": ["artificial intelligence", "data", "models", "prediction"],
+      "content": "Machine learning is a branch of artificial intelligence in which systems learn patterns from data and use them to make predictions or decisions. Common tasks include classification, recommendation, and anomaly detection."
+    },
+    {
+      "id": 9,
+      "title": "French Revolution",
+      "category": "history",
+      "keywords": ["france", "republic", "monarchy", "1789"],
+      "content": "The French Revolution began in 1789 and transformed France from an absolute monarchy into a republic. It influenced modern ideas about citizenship, rights, and political change across the world."
+    },
+    {
+      "id": 10,
+      "title": "DNA",
+      "category": "biology",
+      "keywords": ["genetics", "cells", "heredity", "double helix"],
+      "content": "DNA, or deoxyribonucleic acid, stores the genetic instructions used by living organisms. Its double helix structure helps cells copy and pass information from one generation to the next."
+    },
+    {
+      "id": 11,
+      "title": "Basketball",
+      "category": "sports",
+      "keywords": ["sports", "nba", "teams", "court"],
+      "content": "Basketball is a team sport in which players score by shooting a ball through the opponent's hoop. It emphasizes passing, dribbling, shooting, defense, and fast transitions."
+    },
+    {
+      "id": 12,
+      "title": "Cricket",
+      "category": "sports",
+      "keywords": ["bat", "ball", "wicket", "overs"],
+      "content": "Cricket is a bat and ball sport played between two teams, usually on an oval field with a pitch at the center. Matches can be played in Test, One Day, or T20 formats."
+    },
+    {
+      "id": 13,
+      "title": "Taj Mahal",
+      "category": "culture",
+      "keywords": ["india", "architecture", "agra", "monument"],
+      "content": "The Taj Mahal is a white marble mausoleum in Agra, India, commissioned by Mughal emperor Shah Jahan. It is widely known for its symmetry, craftsmanship, and historical significance."
+    },
+    {
+      "id": 14,
+      "title": "Constitution of India",
+      "category": "civics",
+      "keywords": ["india", "law", "democracy", "rights"],
+      "content": "The Constitution of India is the supreme legal document of the Republic of India. It defines the structure of government, fundamental rights, and guiding principles for governance."
+    },
+    {
+      "id": 15,
+      "title": "Renewable Energy",
+      "category": "environment",
+      "keywords": ["solar", "wind", "hydro", "sustainability"],
+      "content": "Renewable energy comes from natural sources that are replenished quickly, such as sunlight, wind, and flowing water. It is important for reducing dependence on fossil fuels and lowering emissions."
+    },
+    {
+      "id": 16,
+      "title": "Blockchain",
+      "category": "technology",
+      "keywords": ["distributed systems", "ledger", "crypto", "transactions"],
+      "content": "Blockchain is a distributed ledger technology that stores records in linked blocks shared across a network. It is designed to make tampering difficult and to support transparent verification."
+    },
+    {
+      "id": 17,
+      "title": "Sleep",
+      "category": "health",
+      "keywords": ["rest", "brain", "circadian rhythm", "wellness"],
+      "content": "Sleep is a biological process that supports memory, mood regulation, metabolism, and physical recovery. Adults usually benefit from consistent sleep schedules and enough nightly rest."
+    },
+    {
+      "id": 18,
+      "title": "Plate Tectonics",
+      "category": "earth science",
+      "keywords": ["earthquakes", "continents", "geology", "crust"],
+      "content": "Plate tectonics is the scientific theory that Earth's outer shell is divided into moving plates. Their interactions cause earthquakes, mountain building, and volcanic activity."
+    },
+    {
+      "id": 19,
+      "title": "Black Holes",
+      "category": "space",
+      "keywords": ["gravity", "astronomy", "event horizon", "stars"],
+      "content": "A black hole is a region of space where gravity is so strong that not even light can escape beyond the event horizon. Many form after massive stars collapse at the end of their life cycles."
+    },
+    {
+      "id": 20,
+      "title": "William Shakespeare",
+      "category": "literature",
+      "keywords": ["plays", "poetry", "english literature", "drama"],
+      "content": "William Shakespeare was an English playwright and poet whose works include Hamlet, Macbeth, and Romeo and Juliet. His writing has shaped drama, storytelling, and the English language."
+    },
+    {
+      "id": 21,
+      "title": "Impressionism",
+      "category": "art",
+      "keywords": ["painting", "monet", "light", "art history"],
+      "content": "Impressionism was a nineteenth century art movement known for visible brushstrokes, outdoor scenes, and an emphasis on changing light. Artists such as Claude Monet helped define the style."
+    },
+    {
+      "id": 22,
+      "title": "The Internet",
+      "category": "technology",
+      "keywords": ["networking", "web", "communication", "protocols"],
+      "content": "The Internet is a global network of interconnected computer systems that exchange data using standard protocols. It supports services such as the web, email, messaging, and cloud applications."
+    },
+    {
+      "id": 23,
+      "title": "Volcanoes",
+      "category": "earth science",
+      "keywords": ["lava", "magma", "eruption", "geology"],
+      "content": "Volcanoes are openings in Earth's crust through which magma, ash, and gases can escape. Their eruptions can create new landforms but also cause severe local hazards."
+    },
+    {
+      "id": 24,
+      "title": "Email",
+      "category": "technology",
+      "keywords": ["communication", "internet", "messages", "inbox"],
+      "content": "Email is a digital communication method that allows people to send and receive messages over computer networks. It remains widely used for personal communication, work, and identity verification."
+    },
+    {
+      "id": 25,
+      "title": "Entrepreneurship",
+      "category": "business",
+      "keywords": ["startup", "innovation", "risk", "business"],
+      "content": "Entrepreneurship involves identifying opportunities, building products or services, and taking on risk to create value. Successful entrepreneurs often combine market insight with execution and adaptability."
+    },
+    {
+      "id": 26,
+      "title": "Cloud Computing",
+      "category": "technology",
+      "keywords": ["servers", "internet", "storage", "software"],
+      "content": "Cloud computing delivers computing services such as storage, databases, and software over the Internet. It helps teams scale systems without owning all the physical infrastructure themselves."
+    },
+    {
+      "id": 27,
+      "title": "Quantum Mechanics",
+      "category": "physics",
+      "keywords": ["physics", "atoms", "uncertainty", "wave functions"],
+      "content": "Quantum mechanics is the branch of physics that describes matter and energy at very small scales. It explains phenomena such as quantized energy levels, superposition, and probabilistic measurement."
+    },
+    {
+      "id": 28,
+      "title": "Olympic Games",
+      "category": "sports",
+      "keywords": ["international sports", "athletes", "competition", "medals"],
+      "content": "The Olympic Games are major international sporting events featuring summer and winter competitions across many disciplines. Athletes represent their countries and compete for medals."
+    },
+    {
+      "id": 29,
+      "title": "Nutrition",
+      "category": "health",
+      "keywords": ["diet", "vitamins", "food", "wellness"],
+      "content": "Nutrition is the study of how food affects the body and supports growth, repair, and energy. Balanced diets typically include carbohydrates, protein, fats, vitamins, minerals, and adequate hydration."
+    },
+    {
+      "id": 30,
+      "title": "Rainforests",
+      "category": "environment",
+      "keywords": ["forests", "biodiversity", "ecosystems", "climate"],
+      "content": "Rainforests are dense forests that receive heavy rainfall and support extraordinary biodiversity. They play a major role in storing carbon and regulating regional and global climate."
+    },
+    {
+      "id": 31,
+      "title": "Photography",
+      "category": "art",
+      "keywords": ["camera", "composition", "light", "images"],
+      "content": "Photography is the art and practice of capturing images using light and a camera. Important concepts include exposure, composition, focus, and storytelling."
+    },
+    {
+      "id": 32,
+      "title": "Cybersecurity",
+      "category": "technology",
+      "keywords": ["security", "malware", "phishing", "networks"],
+      "content": "Cybersecurity focuses on protecting systems, networks, and data from unauthorized access or attack. Common practices include strong authentication, software updates, backups, and user awareness."
+    },
+    {
+      "id": 33,
+      "title": "Artificial Intelligence Ethics",
+      "category": "technology",
+      "keywords": ["bias", "fairness", "privacy", "responsible ai"],
+      "content": "Artificial intelligence ethics studies how AI systems affect fairness, privacy, accountability, and human autonomy. Responsible AI work aims to reduce harm while improving transparency and oversight."
+    },
+    {
+      "id": 34,
+      "title": "Inflation",
+      "category": "economics",
+      "keywords": ["prices", "economy", "purchasing power", "money"],
+      "content": "Inflation is the general increase in prices over time, which reduces purchasing power if incomes do not rise as well. Central banks often monitor inflation closely when setting monetary policy."
+    },
+    {
+      "id": 35,
+      "title": "Oceans",
+      "category": "science",
+      "keywords": ["marine life", "earth", "water cycle", "currents"],
+      "content": "Oceans cover most of Earth's surface and influence climate, weather, and the global water cycle. They also support rich ecosystems and major human industries such as fishing and shipping."
+    },
+    {
+      "id": 36,
+      "title": "Buddhism",
+      "category": "religion",
+      "keywords": ["beliefs", "history", "meditation", "philosophy"],
+      "content": "Buddhism is a religious and philosophical tradition that began in ancient India and is based on the teachings of the Buddha. It emphasizes ethical living, mindfulness, and insight into suffering and impermanence."
+    },
+    {
+      "id": 37,
+      "title": "Solar Eclipse",
+      "category": "space",
+      "keywords": ["moon", "sun", "astronomy", "shadow"],
+      "content": "A solar eclipse happens when the Moon passes between Earth and the Sun, blocking some or all of the sunlight. Total eclipses occur only along narrow paths where the Moon's shadow reaches Earth."
+    },
+    {
+      "id": 38,
+      "title": "Democracy",
+      "category": "civics",
+      "keywords": ["government", "elections", "citizens", "representation"],
+      "content": "Democracy is a form of government in which people participate directly or through elected representatives. Free elections, accountability, and civil liberties are central democratic ideas."
+    },
+    {
+      "id": 39,
+      "title": "Electric Vehicles",
+      "category": "technology",
+      "keywords": ["cars", "battery", "transport", "sustainability"],
+      "content": "Electric vehicles use electric motors powered by rechargeable batteries instead of internal combustion engines. They can reduce tailpipe emissions, especially when charged using cleaner energy sources."
+    },
+    {
+      "id": 40,
+      "title": "Vaccination",
+      "category": "health",
+      "keywords": ["immune system", "disease prevention", "medicine", "public health"],
+      "content": "Vaccination trains the immune system to recognize and fight specific pathogens before a real infection occurs. It is one of the most effective public health tools for preventing disease."
+    }
+  ]
+}
